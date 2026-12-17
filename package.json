@@ -1,0 +1,14 @@
+{
+  "name": "week2-backend",
+  "version": "1.0.0",
+  "description": "Week 2 Backend Development - MERN Stack",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
